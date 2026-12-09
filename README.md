@@ -76,3 +76,7 @@ This is a small demo test, not a benchmark. Clean, computer-made PDFs are the ea
 - Read the documents straight from the shipment email (Gmail or Outlook trigger).
 - Check HS codes against the customs tariff, not only the format.
 - A larger test set of real-style documents, including scanned ones.
+
+---
+
+Developed by **Teymur Adigozalov** · [GitHub profile](https://github.com/TimMerlo)
