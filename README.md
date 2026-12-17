@@ -2,6 +2,14 @@
 
 Compares a commercial invoice with its packing list **before** the shipment goes to customs, and reports every difference. Claude reads the PDFs; plain code does all the checking. All data in this repository is fake.
 
+## Demo video (1:37)
+
+https://github.com/user-attachments/assets/d945b4d2-6d6c-41db-9464-223bd38bcec8
+
+Upload an invoice and a packing list: Claude reads both,
+and n8n lists every mismatch before customs.
+Automation developed by Teymur Adigozalov. Fake data, AI voice.
+
 ## The problem
 
 Every export shipment of aircraft parts travels with a commercial invoice and a packing list, and customs expects the two to agree. When a quantity, a weight, a part number or an HS code is different, the shipment can be held at customs or stopped at the cargo terminal. Then the documents have to be corrected, signed and sent again, and the shipment misses its flight.
