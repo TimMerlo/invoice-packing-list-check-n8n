@@ -4,7 +4,7 @@ Compares a commercial invoice with its packing list **before** the shipment goes
 
 ## Demo video (1:37)
 
-https://github.com/user-attachments/assets/d945b4d2-6d6c-41db-9464-223bd38bcec8
+https://github.com/user-attachments/assets/33d7f7ef-25d4-4787-853c-55a2d2acb817
 
 Upload an invoice and a packing list: Claude reads both,
 and n8n lists every mismatch before customs.
